@@ -154,6 +154,17 @@ for (up to 15 minutes, no try used). At most 20 messages per Connection per 10 m
 into "N more alerts"), and nothing older than 24 hours is sent. A failed real send shows a warning on the Connections
 page and on the node. No alert is sent about a failed alert.
 
+## If an alert does not arrive
+
+Check these things in order:
+
+- The login and destination are saved under Administration > Connections.
+- An alert node is on the Map and has a line from DockNest, the server or the app.
+- The line has the events you want to receive selected.
+- The destination is not a blocked private address. See [Alert channels and Connections](alert-channels.md), "Outbound safety".
+- For missed backups, check [Missed scheduled backups](#missed-scheduled-backups).
+- For certificate alerts, check [Certificates](#certificates).
+
 ## API
 
 Every route needs a signed-in administrator, or an operator while "Operators can manage alerts" is on (otherwise 403
